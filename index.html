@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Muthaiti JS and PRI school examination results portal">
+    <title>Exams</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid"  id="logInPage" >
+    <form class="logInPage" onsubmit="login()">
+        <div class="title"><h2>Login</h2></div>
+        <div class="input">
+            <input type="text" id="user" required>
+            <label for="Username">Username</label>
+        </div>
+        <div class="input">
+            <input type="number" required>
+            <label for="TSC Number">TSC Number</label>
+        </div>
+        <div class="input">
+            <input type="password" id="pass"  required>
+            <label for="Username">Password</label>
+        </div>
+    </form>
+     <div class="submit">
+            <button type="submit" id="btn" onclick="login()">Login</button>
+    </div>
+</div>
+
+
+    <div class="container" id="container">
+        <div class="header">
+            <div class="col_2">
+                <div class="title"><h1>MUTHAITI EXAM RESULTS</h1></div>
+                <button onclick="logout()">Log out</button>
+            </div>
+            <div class="col_2">
+                <nav class="nav">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="">Exam</a></li>
+                        <li><a href="">Results</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+
+        <div class="main">
+            <div class="row">
+                    <div class="col_2">
+                        <div class="title"><h2>Welcome back</h2></div>
+                        <p>This is Muthaiti JS and PRI exams results feeding website.Thank you.</p>
+                        <div class="sheet"><span>Press here to start feeding you results <button><a href="#exams">Start</a></button></span></div>
+                    </div>
+                    <div class="col_2">
+                        <img src="images/IMG-20250724-WA0003.jpg" alt="image" width="300" height="300">
+                    </div>
+            </div>
+        </div>
+
+        <div class="about" id="about">
+            <div class="row">
+                <div class="col_2">
+                    <p>You will be filling the results in google sheet. Dont interfere with other teachers subjects. Incase of a question,please ask.</p>
+                    <button><a href="https://wa.me/254706919481?text=Hello%20I%20need%20your%20help.%20From%20your%20exams%20Website.">Help</a></button>
+                </div>
+                <div class="col_2">
+                    <img src="images/IMG-20250724-WA0004.jpg" alt="image" width="300" height="300">
+                </div>
+            </div>           
+        </div>
+
+        <div class="exams" id="exams">
+            <div class="title"><h1>Exams Results And Analysis</h1></div>
+            <div class="navbar">
+                <ul id="classList">
+                    <li><a href="">Grade 4W</a></li>
+                    <li><a href="">Grade 4B</a></li>
+                    <li><a href="">Grade 5W</a></li>
+                    <li><a href="">Grade 5B</a></li>
+                    <li><a href="">Grade 6W</a></li>
+                    <li><a href="">Grade 6B</a></li>
+                    <li><a href="https://docs.google.com/spreadsheets/d/1QBCcR119LEE3s6FASqk-s7FybGxg0SdzhGixzcjds2M/edit?usp=sharing" target="_blank">Grade 7C</a></li>
+                    <li><a href="">Grade 8C</a></li>
+                    <li><a href="">Grade 9W</a></li>
+                    <li><a href="">Grade 9B</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Copyright © of Johntyleen Company 2025, All rights reserved</p>
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>    
+</body>
+</html>
